@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açai Delícia</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/acai-logo.png">
+</head>
+
+<body>
+    <header>
+        <img src="images/acai-logo.png" alt="logo">
+        <h1>Açai Delícia</h1>
+        <p class="highlight">O melhor açaí da cidade, com sabores frescos e naturais!</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre Nós</a>
+        <li class="nav-item dropdown" style=" list-style-type: none; color: white; font-weight: bold;">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Menu
+            </a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#catalogo">Catálogo</a></li>
+                <li>
+                    <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="catalogo-void.html">Acompanhamentos</a></li>
+            </ul>
+        </li>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="sobre">
+        <h2>Sobre a Açai Delícia</h2>
+        <div class="sobre">
+            <p>Bem-vindo à Açai Delícia! 🍧💜
+                Aqui é o lugar perfeito para quem ama sabor, frescor e energia! Preparamos bowls de açaí cremosos e
+                refrescantes, feitos com ingredientes selecionados, frutas tropicais fresquinhas, granola crocante e uma
+                variedade de toppings deliciosos para você montar do seu jeito.
+                Cada detalhe é pensado para oferecer uma experiência leve, saudável e cheia de sabor, ideal para
+                qualquer momento do dia — seja para recarregar as energias, se refrescar ou simplesmente se presentear
+                com algo gostoso.
+            </p>
+            <img src="images/atendente.png" alt="Açaí fresco" style="width:50%;">
+        </div>
+    </section>
+
+    <section id="catalogo">
+        <h2>Nosso Catálogo</h2>
+
+        <div class="menu-item">
+            <img src="images/acai-fundobranco.png" alt="copo-acai-300ml"> <br> <br>
+            <h3>Acaí 300ml</h3>
+            <p>Açai pequeno 300ml (Menor Tamanho). R$ 15,00</p>
+            <button class="btn btn-success" onclick="SelectItem('Açaí Pequeno 300ml (Menor Tamanho). R$ 15,00')">
+                Comprar</button> <br> <br>
+        </div>
+
+        <div class="menu-item">
+            <img src="images/acai-500ml.jpg" alt="copo-acai-500ml"> <br> <br>
+            <h3>Açaí 500ml</h3>
+            <p>Tamanho Médio 500ml. R$ 18,00</p>
+            <button class="btn btn-success"
+                onclick="SelectItem('Açaí 500ml (Tamanho Médio). R$ 18,00')">Comprar</button> <br> <br>
+        </div>
+
+        <div class="menu-item">
+            <img src="images/acai-700ml.png" alt="copo-acai-700ml"> <br> <br>
+            <h3>Açaí 700ml</h3>
+            <p>Tamanho Grande 700ml. R$ 20,00</p>
+            <button class="btn btn-success"
+                onclick="SelectItem('Açaí 700ml (Tamanho Grande). R$ 20,00')">Comprar</button> <br>
+            <br>
+        </div>
+
+    </section>
+
+    <section id="contato">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2 class="fw-bold">Contato</h2>
+                <p class="text-muted">
+
+                    Visite-nos na Rua do Açaí, 123 - Centro <br>
+                    Telefone: (11) 99999-9999
+                </p>
+            </div>
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-md-6 text-center">
+                    <p class="lead">Horário de Atendimento</p>
+                    <p>10h às 22h</p>
+                    <ul class="list-unstyled d-flex gap-3 justify-content-center mb-4">
+
+                        <li>
+                            <a href="https://twitter.com" target="_blank"
+                                class="btn btn-dark rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 45px; height: 45px;" data-bs-toggle="tooltip" data-bs-placement="top"
+                                title="Twitter">
+                                <i class="bi bi-twitter"></i>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://facebook.com" target="_blank"
+                                class="btn btn-primary rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 45px; height: 45px;" data-bs-toggle="tooltip" data-bs-placement="top"
+                                title="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://instagram.com" target="_blank"
+                                class="btn btn-danger rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 45px; height: 45px;" data-bs-toggle="tooltip" data-bs-placement="top"
+                                title="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://linkedin.com" target="_blank"
+                                class="btn btn-primary rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 45px; height: 45px;" data-bs-toggle="tooltip" data-bs-placement="top"
+                                title="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- CTA -->
+                    <a href="https://wa.me/5511999999999" class="btn btn-success">
+                        <i class="bi bi-whatsapp me-2"></i> Falar no WhatsApp
+                    </a>
+                </div>
+
+                <!-- Imagem -->
+                <div class="col-md-6 text-center">
+                    <img src="images/contato.png" alt="Loja de açaí" class="img-fluid rounded-4 shadow"
+                        style="max-width: 350px;">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer>
+        <p>&copy; 2026 AçaiDelicia. Todos os direitos reservados.</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        tooltipTriggerList.forEach(el => {
+            new bootstrap.Tooltip(el);
+        });
+    </script>
+</body>
+
+</html>

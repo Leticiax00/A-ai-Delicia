@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #63037a !important;
+    color: #333;
+}
+
+header {
+    background-color: #620069;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    max-width: 100px;
+    height: auto;
+}
+
+nav {
+    background-color: #086400;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffff00;
+}
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 1200px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* SOBRE */
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.sobre p {
+    flex: 1;
+    min-width: 280px;
+    margin-bottom: 20%;
+}
+
+.sobre img {
+    flex: 1;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* CONTATO */
+
+#contato {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+/* MENU */
+#menu {
+    text-align: center;
+}
+
+.menu-item {
+    display: inline-block;
+    width: 30%;
+    margin: 10px;
+    vertical-align: top;
+    text-align: center;
+    border: 2px solid #f3f3f3;
+    border-radius: 40px;
+    box-shadow: 1px 1px 10px #00000057;
+}
+
+.menu-item img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Catalogo*/
+
+.menu-catalogo {
+    display: inline-block;
+    width: 20%;
+    margin: 10px;
+    vertical-align: top;
+    text-align: center;
+    border: 2px solid #f3f3f3;
+  
+    box-shadow: 1px 1px 10px #00000057;
+}
+
+footer {
+    background-color: #daa520;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+h1, h2 {
+    color: #ffffff;
+    font-weight: bold ;
+}
+
+.highlight {
+    color: #ba55d3;
+}
+
+
+/* TABLET */
+@media (max-width: 992px) {
+    .menu-item {
+        width: 45%;
+    }
+
+    .menu-catalogo {
+        width: 30%;
+    }
+
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu-item {
+        width: 100%;
+    }
+
+    .menu-catalogo {
+        width: 100%;
+    }
+
+    section {
+        margin: 10px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+    }
+}

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açai Delícia</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+
+</head>
+
+<body>
+
+    <header>
+        <img src="images/acai-logo.png" alt="logo">
+        <h1>Açai Delícia</h1>
+        <p class="highlight">O melhor açaí da cidade, com sabores frescos e naturais!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#sobre">Sobre Nós</a>
+        <li class="nav-item dropdown" style=" list-style-type: none; color: white; font-weight: bold;">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Menu
+            </a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="index.html#catalogo">Catálogo</a></li>
+                <li>
+                    <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="catalogo-void.html">Acompanhamentos</a></li>
+            </ul>
+        </li>
+        <a href="index.html#contato">Contato</a>
+    </nav>
+
+    <section id="catalogo">
+
+        <h2>Item selecionado:</h2>
+
+        <p id="itemSelecionado">Nenhum item selecionado</p>
+
+        <button class="btn btn-danger btn-sm" onclick="removerItemSelecionado()">
+            Excluir item
+        </button>
+
+        <h3>Acompanhamentos</h3>
+        <ul id="acompanhamentoADD"></ul>
+
+        <h3>Cobertura</h3>
+        <ul id="coberturaADD"></ul>
+
+
+        <!-- Busca do item selecionado = Localstorege -->
+        <script>
+            const item = sessionStorage.getItem('itemSelecionado');
+            if (item) {
+                document.getElementById('itemSelecionado').innerText = item;
+            } else {
+                document.getElementById('itemSelecionado').innerText = "Nenhum item selecionado";
+            }
+
+        </script>
+
+
+        <h2>Acompanhamentos</h2>
+
+        <div class="menu-catalogo">
+            <h3>Confete</h3>
+            <button class="btn btn-success" onclick="addAcompanhamento('Confete'); mostrarToast('Confete adicionado');">
+                Adicionar
+            </button>
+            <br> <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Paçoquinha</h3>
+            <button class="btn btn-success" onclick="addAcompanhamento('Paçoquinha')">Adicionar</button> <br> <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Gotas de Chocolate</h3>
+            <button class="btn btn-success" onclick="addAcompanhamento('Gotas de Chocolate')">Adicionar</button> <br>
+            <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Leite em Pó</h3>
+            <button class="btn btn-success" onclick="addAcompanhamento('Leite em Pó')">Adicionar</button> <br> <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Farinha Lactea</h3>
+            <button class="btn btn-success" onclick="addAcompanhamento('Farinha Lactea')">Adicionar</button> <br> <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Óreo</h3>
+            <button class="btn btn-success" onclick="addAcompanhamento('Óreo')">Adicionar</button> <br> <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Ovomaltine</h3>
+            <button class="btn btn-success" onclick="addAcompanhamento('Ovomaltine')">Adicionar</button> <br> <br>
+        </div> <br> <br>
+
+        <h2>Coberturas</h2>
+
+        <div class="menu-catalogo">
+            <h3>Cobertura de Chocolate</h3>
+            <button class="btn btn-primary" onclick="addCobertura('Cobertura de Chocolate')">Adicionar</button>
+            <br>
+            <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Leite Condensado</h3>
+            <button class="btn btn-primary" onclick="addCobertura('Leite Condensado')">Adicionar</button> <br> <br>
+        </div>
+
+        <div class="menu-catalogo">
+            <h3>Cobertura de Morango</h3>
+            <button class="btn btn-primary" onclick="addCobertura('Cobertura de Morango')">Adicionar</button> <br>
+            <br>
+        </div> <br> <br>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AçaiDelicia. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+    <div class="toast-container position-fixed top-0 end-0 p-3">
+
+        <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true"
+            data-bs-autohide="false">
+
+            <div class="toast-header">
+                <strong class="me-auto">Item Adicionado com Sucesso!</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
